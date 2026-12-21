@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "BioTour Emprende",
+    "slug": "biotour-emprendedor",
+    "version": "1.0.0",
+    "description": "Panel para negocios turísticos del Biobío: publica experiencias, gestiona reservas y conversa con tus clientes.",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#faf7f4",
+    "scheme": "biotouremprende",
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "cl.biotour.emprendedor",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "package": "cl.biotour.emprendedor",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#f94a27",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/icon.png",
+      "name": "BioTour Emprende",
+      "shortName": "BioTour",
+      "lang": "es",
+      "description": "Panel para negocios turísticos del Biobío: publica experiencias, gestiona reservas y conversa con tus clientes.",
+      "themeColor": "#f94a27",
+      "backgroundColor": "#faf7f4",
+      "display": "standalone"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#f94a27",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 170
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BioTour Emprende usa tus fotos para las imágenes de tus experiencias y tu negocio."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#f94a27",
+          "defaultChannel": "default"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "apiBaseUrl": "https://biotourchile.cl/api/v1",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "3333d89b-56ec-4dde-8a8f-d982d7c741a4"
+      }
+    },
+    "owner": "youngriggz"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942643551096",
+    "project_id": "biotour-a4bb2",
+    "storage_bucket": "biotour-a4bb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942643551096:android:e2c12b0c5805e85466868d",
+        "android_client_info": {
+          "package_name": "cl.biotour.emprendedor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5QAOuLxu24QJa7m_zBQNnr_oWsvvbjLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
